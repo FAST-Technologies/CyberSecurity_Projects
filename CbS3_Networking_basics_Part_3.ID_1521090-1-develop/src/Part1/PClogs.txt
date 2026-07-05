@@ -1,0 +1,64 @@
+PC1> ip 192.168.10.2 255.255.255.0
+Checking for duplicate address...
+PC1 : 192.168.10.2 255.255.255.0
+
+PC1> write memory
+Saving startup configuration to memory.vpc
+.  done
+
+PC1> 
+PC2> ip 192.168.20.2 255.255.255.0
+Checking for duplicate address...
+PC2 : 192.168.20.2 255.255.255.0
+
+PC2> write memory
+Saving startup configuration to memory.vpc
+.  done
+
+PC2> 
+PC3> ip 192.168.10.3 255.255.255.0
+Checking for duplicate address...
+PC3 : 192.168.10.3 255.255.255.0
+
+PC3> write memory
+Saving startup configuration to memory.vpc
+.  done
+
+PC3> 
+PC4> ip 192.168.20.3 255.255.255.0
+Checking for duplicate address...
+PC4 : 192.168.20.3 255.255.255.0
+
+PC4> write memory
+Saving startup configuration to memory.vpc
+.  done
+
+PC4>
+
+PC1> ping 192.168.10.3
+
+84 bytes from 192.168.10.3 icmp_seq=1 ttl=64 time=2.181 ms
+84 bytes from 192.168.10.3 icmp_seq=2 ttl=64 time=2.429 ms
+84 bytes from 192.168.10.3 icmp_seq=3 ttl=64 time=2.410 ms
+84 bytes from 192.168.10.3 icmp_seq=4 ttl=64 time=2.463 ms
+84 bytes from 192.168.10.3 icmp_seq=5 ttl=64 time=2.326 ms
+
+PC1> ping 192.168.20.2
+
+host (255.255.255.0) not reachable
+
+PC1>
+
+PC2> ip 192.168.20.2 255.255.255.0
+Checking for duplicate address...
+PC2 : 192.168.20.2 255.255.255.0
+
+PC2> ping 192.168.20.3
+
+84 bytes from 192.168.20.3 icmp_seq=1 ttl=64 time=2.193 ms
+84 bytes from 192.168.20.3 icmp_seq=2 ttl=64 time=2.470 ms
+84 bytes from 192.168.20.3 icmp_seq=3 ttl=64 time=2.574 ms
+84 bytes from 192.168.20.3 icmp_seq=4 ttl=64 time=2.459 ms
+84 bytes from 192.168.20.3 icmp_seq=5 ttl=64 time=2.412 ms
+
+PC2>

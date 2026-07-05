@@ -1,0 +1,684 @@
+Здесь перечислены фреймы формата NTP, полученные на этапе анализа сететвого траффика через Wireshark в файле ntp_1.pcap:
+
+Уточнение: делал на WSL, NTP настроен на роутерах 1 и 3, время синхронизировано
+
+5	27.604767	172.30.81.166	185.125.190.56	NTP	90	NTP Version 4, client
+
+Frame 5: 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 13, 2025 13:29:31.297642000 +07
+    UTC Arrival Time: Jul 13, 2025 06:29:31.297642000 UTC
+    Epoch Arrival Time: 1752388171.297642000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 27.350559000 seconds]
+    [Time delta from previous displayed frame: 0.000000000 seconds]
+    [Time since reference or first frame: 27.604767000 seconds]
+    Frame Number: 5
+    Frame Length: 90 bytes (720 bits)
+    Capture Length: 90 bytes (720 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:ntp]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: Microsoft_57:88:35 (00:15:5d:57:88:35), Dst: Microsoft_57:85:31 (00:15:5d:57:85:31)
+    Destination: Microsoft_57:85:31 (00:15:5d:57:85:31)
+        Address: Microsoft_57:85:31 (00:15:5d:57:85:31)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: Microsoft_57:88:35 (00:15:5d:57:88:35)
+        Address: Microsoft_57:88:35 (00:15:5d:57:88:35)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 172.30.81.166, Dst: 185.125.190.56
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xb8 (DSCP: EF PHB, ECN: Not-ECT)
+        1011 10.. = Differentiated Services Codepoint: Expedited Forwarding (46)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 76
+    Identification: 0xe5fa (58874)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0xde73 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 172.30.81.166
+    Destination Address: 185.125.190.56
+User Datagram Protocol, Src Port: 50952, Dst Port: 123
+    Source Port: 50952
+    Destination Port: 123
+    Length: 56
+    Checksum: 0x75c4 [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 0]
+    [Timestamps]
+        [Time since first frame: 0.000000000 seconds]
+        [Time since previous frame: 0.000000000 seconds]
+    UDP payload (48 bytes)
+Network Time Protocol (NTP Version 4, client)
+    Flags: 0x23, Leap Indicator: no warning, Version number: NTP Version 4, Mode: client
+        00.. .... = Leap Indicator: no warning (0)
+        ..10 0... = Version number: NTP Version 4 (4)
+        .... .011 = Mode: client (3)
+    [Response In: 6]
+    Peer Clock Stratum: unspecified or invalid (0)
+    Peer Polling Interval: 0 (1 seconds)
+    Peer Clock Precision: 0 (1.000000000 seconds)
+    Root Delay: 0.000000 seconds
+    Root Dispersion: 0.000000 seconds
+    Reference ID: NULL
+    Reference Timestamp: NULL
+    Origin Timestamp: NULL
+    Receive Timestamp: NULL
+    Transmit Timestamp: Sep 24, 1974 07:54:58.543509464 UTC
+
+
+6	28.025930	185.125.190.56	172.30.81.166	NTP	90	NTP Version 4, server
+
+Frame 6: 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 13, 2025 13:29:31.718805000 +07
+    UTC Arrival Time: Jul 13, 2025 06:29:31.718805000 UTC
+    Epoch Arrival Time: 1752388171.718805000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.421163000 seconds]
+    [Time delta from previous displayed frame: 0.421163000 seconds]
+    [Time since reference or first frame: 28.025930000 seconds]
+    Frame Number: 6
+    Frame Length: 90 bytes (720 bits)
+    Capture Length: 90 bytes (720 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:ntp]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: Microsoft_57:85:31 (00:15:5d:57:85:31), Dst: Microsoft_57:88:35 (00:15:5d:57:88:35)
+    Destination: Microsoft_57:88:35 (00:15:5d:57:88:35)
+        Address: Microsoft_57:88:35 (00:15:5d:57:88:35)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: Microsoft_57:85:31 (00:15:5d:57:85:31)
+        Address: Microsoft_57:85:31 (00:15:5d:57:85:31)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 185.125.190.56, Dst: 172.30.81.166
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 76
+    Identification: 0x7c86 (31878)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 48
+    Protocol: UDP (17)
+    Header Checksum: 0x58a0 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 185.125.190.56
+    Destination Address: 172.30.81.166
+User Datagram Protocol, Src Port: 123, Dst Port: 50952
+    Source Port: 123
+    Destination Port: 50952
+    Length: 56
+    Checksum: 0x99e1 [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 0]
+    [Timestamps]
+        [Time since first frame: 0.421163000 seconds]
+        [Time since previous frame: 0.421163000 seconds]
+    UDP payload (48 bytes)
+Network Time Protocol (NTP Version 4, server)
+    Flags: 0x24, Leap Indicator: no warning, Version number: NTP Version 4, Mode: server
+        00.. .... = Leap Indicator: no warning (0)
+        ..10 0... = Version number: NTP Version 4 (4)
+        .... .100 = Mode: server (4)
+    [Request In: 5]
+    [Delta Time: 0.421163000 seconds]
+    Peer Clock Stratum: secondary reference (2)
+    Peer Polling Interval: 0 (1 seconds)
+    Peer Clock Precision: -25 (0.000000030 seconds)
+    Root Delay: 0.001038 seconds
+    Root Dispersion: 0.000214 seconds
+    Reference ID: 183.160.133.132
+    Reference Timestamp: Jul 13, 2025 06:29:07.182579657 UTC
+    Origin Timestamp: Sep 24, 1974 07:54:58.543509464 UTC
+    Receive Timestamp: Jul 13, 2025 06:29:32.230792519 UTC
+    Transmit Timestamp: Jul 13, 2025 06:29:32.230802813 UTC
+
+9	60.838874	172.30.81.166	185.125.190.56	NTP	90	NTP Version 4, client
+
+Frame 9: 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 13, 2025 13:30:04.531749000 +07
+    UTC Arrival Time: Jul 13, 2025 06:30:04.531749000 UTC
+    Epoch Arrival Time: 1752388204.531749000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 27.350318000 seconds]
+    [Time delta from previous displayed frame: 32.812944000 seconds]
+    [Time since reference or first frame: 60.838874000 seconds]
+    Frame Number: 9
+    Frame Length: 90 bytes (720 bits)
+    Capture Length: 90 bytes (720 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:ntp]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: Microsoft_57:88:35 (00:15:5d:57:88:35), Dst: Microsoft_57:85:31 (00:15:5d:57:85:31)
+    Destination: Microsoft_57:85:31 (00:15:5d:57:85:31)
+        Address: Microsoft_57:85:31 (00:15:5d:57:85:31)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: Microsoft_57:88:35 (00:15:5d:57:88:35)
+        Address: Microsoft_57:88:35 (00:15:5d:57:88:35)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 172.30.81.166, Dst: 185.125.190.56
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xb8 (DSCP: EF PHB, ECN: Not-ECT)
+        1011 10.. = Differentiated Services Codepoint: Expedited Forwarding (46)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 76
+    Identification: 0xf8ce (63694)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0xcb9f [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 172.30.81.166
+    Destination Address: 185.125.190.56
+User Datagram Protocol, Src Port: 34998, Dst Port: 123
+    Source Port: 34998
+    Destination Port: 123
+    Length: 56
+    Checksum: 0x75c4 [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 1]
+    [Timestamps]
+        [Time since first frame: 0.000000000 seconds]
+        [Time since previous frame: 0.000000000 seconds]
+    UDP payload (48 bytes)
+Network Time Protocol (NTP Version 4, client)
+    Flags: 0x23, Leap Indicator: no warning, Version number: NTP Version 4, Mode: client
+        00.. .... = Leap Indicator: no warning (0)
+        ..10 0... = Version number: NTP Version 4 (4)
+        .... .011 = Mode: client (3)
+    [Response In: 10]
+    Peer Clock Stratum: unspecified or invalid (0)
+    Peer Polling Interval: 0 (1 seconds)
+    Peer Clock Precision: 0 (1.000000000 seconds)
+    Root Delay: 0.000000 seconds
+    Root Dispersion: 0.000000 seconds
+    Reference ID: NULL
+    Reference Timestamp: NULL
+    Origin Timestamp: NULL
+    Receive Timestamp: NULL
+    Transmit Timestamp: Mar  9, 2021 22:48:28.113197799 UTC
+
+
+10	61.210114	185.125.190.56	172.30.81.166	NTP	90	NTP Version 4, server
+
+Frame 10: 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 13, 2025 13:30:04.902989000 +07
+    UTC Arrival Time: Jul 13, 2025 06:30:04.902989000 UTC
+    Epoch Arrival Time: 1752388204.902989000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.371240000 seconds]
+    [Time delta from previous displayed frame: 0.371240000 seconds]
+    [Time since reference or first frame: 61.210114000 seconds]
+    Frame Number: 10
+    Frame Length: 90 bytes (720 bits)
+    Capture Length: 90 bytes (720 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:ntp]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: Microsoft_57:85:31 (00:15:5d:57:85:31), Dst: Microsoft_57:88:35 (00:15:5d:57:88:35)
+    Destination: Microsoft_57:88:35 (00:15:5d:57:88:35)
+        Address: Microsoft_57:88:35 (00:15:5d:57:88:35)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: Microsoft_57:85:31 (00:15:5d:57:85:31)
+        Address: Microsoft_57:85:31 (00:15:5d:57:85:31)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 185.125.190.56, Dst: 172.30.81.166
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 76
+    Identification: 0x90ba (37050)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 48
+    Protocol: UDP (17)
+    Header Checksum: 0x446c [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 185.125.190.56
+    Destination Address: 172.30.81.166
+User Datagram Protocol, Src Port: 123, Dst Port: 34998
+    Source Port: 123
+    Destination Port: 34998
+    Length: 56
+    Checksum: 0x1c5e [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 1]
+    [Timestamps]
+        [Time since first frame: 0.371240000 seconds]
+        [Time since previous frame: 0.371240000 seconds]
+    UDP payload (48 bytes)
+Network Time Protocol (NTP Version 4, server)
+    Flags: 0x24, Leap Indicator: no warning, Version number: NTP Version 4, Mode: server
+        00.. .... = Leap Indicator: no warning (0)
+        ..10 0... = Version number: NTP Version 4 (4)
+        .... .100 = Mode: server (4)
+    [Request In: 9]
+    [Delta Time: 0.371240000 seconds]
+    Peer Clock Stratum: secondary reference (2)
+    Peer Polling Interval: 0 (1 seconds)
+    Peer Clock Precision: -25 (0.000000030 seconds)
+    Root Delay: 0.001038 seconds
+    Root Dispersion: 0.000259 seconds
+    Reference ID: 183.160.133.132
+    Reference Timestamp: Jul 13, 2025 06:29:07.182579657 UTC
+    Origin Timestamp: Mar  9, 2021 22:48:28.113197799 UTC
+    Receive Timestamp: Jul 13, 2025 06:30:05.490134460 UTC
+    Transmit Timestamp: Jul 13, 2025 06:30:05.490144776 UTC
+
+15	94.099924	172.30.81.166	185.125.190.56	NTP	90	NTP Version 4, client
+
+Frame 15: 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 13, 2025 13:30:37.792799000 +07
+    UTC Arrival Time: Jul 13, 2025 06:30:37.792799000 UTC
+    Epoch Arrival Time: 1752388237.792799000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 27.326347000 seconds]
+    [Time delta from previous displayed frame: 32.889810000 seconds]
+    [Time since reference or first frame: 94.099924000 seconds]
+    Frame Number: 15
+    Frame Length: 90 bytes (720 bits)
+    Capture Length: 90 bytes (720 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:ntp]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: Microsoft_57:88:35 (00:15:5d:57:88:35), Dst: Microsoft_57:85:31 (00:15:5d:57:85:31)
+    Destination: Microsoft_57:85:31 (00:15:5d:57:85:31)
+        Address: Microsoft_57:85:31 (00:15:5d:57:85:31)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: Microsoft_57:88:35 (00:15:5d:57:88:35)
+        Address: Microsoft_57:88:35 (00:15:5d:57:88:35)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 172.30.81.166, Dst: 185.125.190.56
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xb8 (DSCP: EF PHB, ECN: Not-ECT)
+        1011 10.. = Differentiated Services Codepoint: Expedited Forwarding (46)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 76
+    Identification: 0x0179 (377)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0xc2f5 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 172.30.81.166
+    Destination Address: 185.125.190.56
+User Datagram Protocol, Src Port: 33552, Dst Port: 123
+    Source Port: 33552
+    Destination Port: 123
+    Length: 56
+    Checksum: 0x75c4 [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 2]
+    [Timestamps]
+        [Time since first frame: 0.000000000 seconds]
+        [Time since previous frame: 0.000000000 seconds]
+    UDP payload (48 bytes)
+Network Time Protocol (NTP Version 4, client)
+    Flags: 0x23, Leap Indicator: no warning, Version number: NTP Version 4, Mode: client
+        00.. .... = Leap Indicator: no warning (0)
+        ..10 0... = Version number: NTP Version 4 (4)
+        .... .011 = Mode: client (3)
+    [Response In: 16]
+    Peer Clock Stratum: unspecified or invalid (0)
+    Peer Polling Interval: 0 (1 seconds)
+    Peer Clock Precision: 0 (1.000000000 seconds)
+    Root Delay: 0.000000 seconds
+    Root Dispersion: 0.000000 seconds
+    Reference ID: NULL
+    Reference Timestamp: NULL
+    Origin Timestamp: NULL
+    Receive Timestamp: NULL
+    Transmit Timestamp: Feb  1, 2061 15:29:28.004772573 UTC
+
+16	94.395745	185.125.190.56	172.30.81.166	NTP	90	NTP Version 4, server
+
+Frame 16: 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 13, 2025 13:30:38.088620000 +07
+    UTC Arrival Time: Jul 13, 2025 06:30:38.088620000 UTC
+    Epoch Arrival Time: 1752388238.088620000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.295821000 seconds]
+    [Time delta from previous displayed frame: 0.295821000 seconds]
+    [Time since reference or first frame: 94.395745000 seconds]
+    Frame Number: 16
+    Frame Length: 90 bytes (720 bits)
+    Capture Length: 90 bytes (720 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:ntp]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: Microsoft_57:85:31 (00:15:5d:57:85:31), Dst: Microsoft_57:88:35 (00:15:5d:57:88:35)
+    Destination: Microsoft_57:88:35 (00:15:5d:57:88:35)
+        Address: Microsoft_57:88:35 (00:15:5d:57:88:35)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: Microsoft_57:85:31 (00:15:5d:57:85:31)
+        Address: Microsoft_57:85:31 (00:15:5d:57:85:31)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 185.125.190.56, Dst: 172.30.81.166
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x48 (DSCP: AF21, ECN: Not-ECT)
+        0100 10.. = Differentiated Services Codepoint: Assured Forwarding 21 (18)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 76
+    Identification: 0x9bf3 (39923)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 51
+    Protocol: UDP (17)
+    Header Checksum: 0x35eb [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 185.125.190.56
+    Destination Address: 172.30.81.166
+User Datagram Protocol, Src Port: 123, Dst Port: 33552
+    Source Port: 123
+    Destination Port: 33552
+    Length: 56
+    Checksum: 0x3c7a [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 2]
+    [Timestamps]
+        [Time since first frame: 0.295821000 seconds]
+        [Time since previous frame: 0.295821000 seconds]
+    UDP payload (48 bytes)
+Network Time Protocol (NTP Version 4, server)
+    Flags: 0x24, Leap Indicator: no warning, Version number: NTP Version 4, Mode: server
+        00.. .... = Leap Indicator: no warning (0)
+        ..10 0... = Version number: NTP Version 4 (4)
+        .... .100 = Mode: server (4)
+    [Request In: 15]
+    [Delta Time: 0.295821000 seconds]
+    Peer Clock Stratum: secondary reference (2)
+    Peer Polling Interval: 0 (1 seconds)
+    Peer Clock Precision: -25 (0.000000030 seconds)
+    Root Delay: 0.001038 seconds
+    Root Dispersion: 0.000229 seconds
+    Reference ID: 183.160.133.132
+    Reference Timestamp: Jul 13, 2025 06:30:12.132810702 UTC
+    Origin Timestamp: Feb  1, 2061 15:29:28.004772573 UTC
+    Receive Timestamp: Jul 13, 2025 06:30:38.742576569 UTC
+    Transmit Timestamp: Jul 13, 2025 06:30:38.742590073 UTC
+
+Логи Роутера R1:
+
+R1#enable
+R1#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+R1(config)#ntp master 1
+R1(config)#clock timezone NSK 7
+R1(config)#
+Mar  1 00:11:37.295: %SYS-6-CLOCKUPDATE: System clock has been updated from 00:11:37 UTC Fri Mar 1 2002 to 07:11:37 NSK Fri Mar 1 2002, configured from console by console.
+R1(config)#
+R1#
+Mar  1 00:13:08.495: %SYS-5-CONFIG_I: Configured from console by console
+R1#clock set 12:16:00 13 Jul 2025
+R1#
+.Jul 13 05:16:00.000: %SYS-6-CLOCKUPDATE: System clock has been updated from 07:13:46 NSK Fri Mar 1 2002 to 12:16:00 NSK Sun Jul 13 2025, configured from console by console.
+R1#write memory
+Building configuration...
+[OK]
+R1#show ntp status
+Clock is synchronized, stratum 1, reference is .LOCL.
+nominal freq is 250.0000 Hz, actual freq is 250.0000 Hz, precision is 2**24
+reference time is EC1DBF92.93766875 (12:16:02.576 NSK Sun Jul 13 2025)
+clock offset is 0.0000 msec, root delay is 0.00 msec
+root dispersion is 15875.02 msec, peer dispersion is 15875.02 msec
+R1#show clock
+12:24:22.967 NSK Sun Jul 13 2025
+R1#show running-config | include ntp
+ntp master 1
+R1#show clock
+12:27:30.687 NSK Sun Jul 13 2025
+R1#clock set 12:30:00 13 Jul 2025
+R1#show clock                    
+.Jul 13 05:30:00.000: %SYS-6-CLOCKUPDATE: System clock has been updated from 12:27:56 NSK Sun Jul 13 2025 to 12:30:00 NSK Sun Jul 13 2025, configured from console by console.
+R1#show clock
+.12:30:03.715 NSK Sun Jul 13 2025
+R1#show clock
+12:36:10.959 NSK Sun Jul 13 2025
+R1#show clock
+12:39:35.659 NSK Sun Jul 13 2025
+R1#show clock
+13:16:58.199 NSK Sun Jul 13 2025
+R1#
+
+Роутер 3:
+
+Trying 127.0.0.1...
+Connected to localhost.
+Escape character is '^]'.
+Connected to Dynamips VM "R3" (ID 3, type c3745) - Console port
+Press ENTER to get the prompt.
+chos to 10.10.10.1, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 88/93/100 ms
+R3#show clock
+.01:02:50.707 EST Wed Jan 1 2020
+R3#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+R3(config)#clock timezone NSK 7
+R3(config)#
+.Jan  1 05:04:38.547: %SYS-6-CLOCKUPDATE: System clock has been updated from 01:04:38 EST Wed Jan 1 2020 to 12:04:38 NSK Wed Jan 1 2020, configured from console by console.
+R3(config)#exit
+R3#
+.Jan  1 05:04:41.735: %SYS-5-CONFIG_I: Configured from console by console
+R3#show clock
+.12:04:49.723 NSK Wed Jan 1 2020
+R3#show ntp associations
+
+      address         ref clock     st  when  poll reach  delay  offset    disp
+ ~10.10.10.1       .LOCL.            1   251  1024  377    64.1  174529    38.2
+ * master (synced), # master (unsynced), + selected, - candidate, ~ configured
+R3#show clock
+.12:05:23.099 NSK Wed Jan 1 2020
+R3#ntp update
+       ^
+% Invalid input detected at '^' marker.
+
+R3#enable 
+R3#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+R3(config)#ntp update
+               ^
+% Invalid input detected at '^' marker.
+
+R3(config)#
+R3#
+.Jan  1 05:06:08.239: %SYS-5-CONFIG_I: Configured from console by console
+R3#clock set 12:00:00 13 Jul 2025
+R3#
+.Jul 13 05:00:00.000: %SYS-6-CLOCKUPDATE: System clock has been updated from 12:09:32 NSK Wed Jan 1 2020 to 12:00:00 NSK Sun Jul 13 2025, configured from console by console.
+R3#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+R3(config)#ntp server 10.10.10.1
+R3(config)#exit
+R3#
+.Jul 13 05:00:21.359: %SYS-5-CONFIG_I: Configured from console by console
+R3#show time
+
+R3#show clock
+.12:00:49.631 NSK Sun Jul 13 2025
+R3#enable
+R3#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+R3(config)#exit
+R3#
+.Jul 13 05:02:02.559: %SYS-5-CONFIG_I: Configured from console by console
+R3#write memory
+Building configuration...
+[OK]
+R3#show clock        
+.12:02:19.515 NSK Sun Jul 13 2025
+R3#show ntp associations
+
+      address         ref clock     st  when  poll reach  delay  offset    disp
+ ~10.10.10.1       .LOCL.            1    49    64    7    68.0  183305  8873.6
+ * master (synced), # master (unsynced), + selected, - candidate, ~ configured
+R3#enable
+R3#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+R3(config)#ntp server 10.10.10.1
+R3(config)#exit
+R3#
+.Jul 13 05:05:07.431: %SYS-5-CONFIG_I: Configured from console by console
+R3#show ip route
+Codes: C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route
+
+Gateway of last resort is not set
+
+     10.0.0.0/24 is subnetted, 2 subnets
+S       10.10.10.0 [1/0] via 10.10.20.1
+C       10.10.20.0 is directly connected, FastEthernet0/0
+R3#show ntp associations
+
+      address         ref clock     st  when  poll reach  delay  offset    disp
+*~10.10.10.1       .LOCL.            1     2    64    3    76.1    1.98  7990.6
+ * master (synced), # master (unsynced), + selected, - candidate, ~ configured
+R3#show clock
+12:39:19.461 NSK Sun Jul 13 2025
+R3#ping 10.10.10.1
+
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 10.10.10.1, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 88/92/96 ms
+R3#ping 10.10.10.1
+
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 10.10.10.1, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 112/137/164 ms
+R3#ping 10.10.10.1
+
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 10.10.10.1, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 88/90/96 ms
+R3#ping 10.10.10.1
+
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 10.10.10.1, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 72/88/96 ms
+R3#show running-config | include ntp
+ntp clock-period 17179886
+ntp server 10.10.10.1
+R3#show ntp associations
+
+      address         ref clock     st  when  poll reach  delay  offset    disp
+*~10.10.10.1       .LOCL.            1    48    64  177    64.1  -6196.  6680.1
+ * master (synced), # master (unsynced), + selected, - candidate, ~ configured
+R3#show clock
+13:14:52.428 NSK Sun Jul 13 2025
+R3#show clock
+13:15:11.296 NSK Sun Jul 13 2025
+R3#show clock
+13:17:09.928 NSK Sun Jul 13 2025
+R3#ping 10.10.10.1
+
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 10.10.10.1, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 88/97/124 ms
+R3#show clock     
+13:19:00.160 NSK Sun Jul 13 2025
+R3#show ntp associations
+
+      address         ref clock     st  when  poll reach  delay  offset    disp
+*~10.10.10.1       .LOCL.            1     4    64  377    64.1  -7604.  2874.6
+ * master (synced), # master (unsynced), + selected, - candidate, ~ configured
+R3#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+R3(config)#ntp server 10.10.10.1 prefer
+R3(config)#no ntp server 185.125.190.56
+%NTP: unrecognized peer
+R3(config)#exit
+R3#w
+.Jul 13 06:24:36.881: %SYS-5-CONFIG_I: Configured from console by console
+R3#write memory
+Building configuration...
+[OK]
+R3#show ntp associations
+
+      address         ref clock     st  when  poll reach  delay  offset    disp
+ ~10.10.10.1       .LOCL.            1     4    64    0    76.0  -9131.  16000.
+ * master (synced), # master (unsynced), + selected, - candidate, ~ configured
+R3#show clock           
+.13:25:15.745 NSK Sun Jul 13 2025
+R3#ping 10.10.10.1      
+
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 10.10.10.1, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 88/103/120 ms
+R3#

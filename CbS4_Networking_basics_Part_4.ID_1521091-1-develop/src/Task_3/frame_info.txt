@@ -1,0 +1,137 @@
+No.     Time           Source                Destination           Protocol Length Info
+   1983 140.262411968  127.0.0.1             127.0.0.1             FTP-DATA 128    [TCP Port numbers reused] FTP Data: 74 bytes
+
+Frame 1983: 128 bytes on wire (1024 bits), 128 bytes captured (1024 bits) on interface lo, id 0
+Ethernet II, Src: 00:00:00_00:00:00 (00:00:00:00:00:00), Dst: 00:00:00_00:00:00 (00:00:00:00:00:00)
+    Destination: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        Address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        Address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 114
+    Identification: 0x0001 (1)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x7c83 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+Transmission Control Protocol, Src Port: 20, Dst Port: 12345, Seq: 0, Len: 74
+FTP Data (74 bytes data)
+[Setup frame: 1983]
+Line-based text data (1 lines)
+
+1	0.000000000	127.0.0.1	127.0.0.1	FTP-DATA	128	FTP Data: 74 bytes
+
+Frame 1: 128 bytes on wire (1024 bits), 128 bytes captured (1024 bits) on interface lo, id 0
+    Section number: 1
+    Interface id: 0 (lo)
+        Interface name: lo
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Aug  1, 2025 15:57:11.859056692 +07
+    UTC Arrival Time: Aug  1, 2025 08:57:11.859056692 UTC
+    Epoch Arrival Time: 1754038631.859056692
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000000000 seconds]
+    [Time delta from previous displayed frame: 0.000000000 seconds]
+    [Time since reference or first frame: 0.000000000 seconds]
+    Frame Number: 1
+    Frame Length: 128 bytes (1024 bits)
+    Capture Length: 128 bytes (1024 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:tcp:ftp-data:data-text-lines]
+    [Coloring Rule Name: TCP SYN/FIN]
+    [Coloring Rule String: tcp.flags & 0x02 || tcp.flags.fin == 1]
+Ethernet II, Src: 00:00:00_00:00:00 (00:00:00:00:00:00), Dst: 00:00:00_00:00:00 (00:00:00:00:00:00)
+    Destination: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        Address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        Address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 114
+    Identification: 0x0001 (1)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x7c83 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+Transmission Control Protocol, Src Port: 20, Dst Port: 12345, Seq: 0, Len: 74
+    Source Port: 20
+    Destination Port: 12345
+    [Stream index: 0]
+    [Conversation completeness: Incomplete (9)]
+    [TCP Segment Len: 74]
+    Sequence Number: 0    (relative sequence number)
+    Sequence Number (raw): 0
+    [Next Sequence Number: 75    (relative sequence number)]
+    Acknowledgment Number: 0
+    Acknowledgment number (raw): 0
+    0101 .... = Header Length: 20 bytes (5)
+    Flags: 0x002 (SYN)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...0 .... = Acknowledgment: Not set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..1. = Syn: Set
+            [Expert Info (Chat/Sequence): Connection establish request (SYN): server port 12345]
+                [Connection establish request (SYN): server port 12345]
+                [Severity level: Chat]
+                [Group: Sequence]
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ··········S·]
+    Window: 8192
+    [Calculated window size: 8192]
+    Checksum: 0x8af8 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    [Timestamps]
+        [Time since first frame in this TCP stream: 0.000000000 seconds]
+        [Time since previous frame in this TCP stream: 0.000000000 seconds]
+    [SEQ/ACK analysis]
+        [Bytes in flight: 74]
+        [Bytes sent since last PSH flag: 74]
+    TCP payload (74 bytes)
+FTP Data (74 bytes data)
+[Setup frame: 1]
+Line-based text data (1 lines)
+    Dear Steel Cat! This is no attack, it's my humster Pinkie you should track
+
+0000   00 00 00 00 00 00 00 00 00 00 00 00 08 00 45 00   ..............E.
+0010   00 72 00 01 00 00 40 06 7c 83 7f 00 00 01 7f 00   .r....@.|.......
+0020   00 01 00 14 30 39 00 00 00 00 00 00 00 00 50 02   ....09........P.
+0030   20 00 8a f8 00 00 44 65 61 72 20 53 74 65 65 6c    .....Dear Steel
+0040   20 43 61 74 21 20 54 68 69 73 20 69 73 20 6e 6f    Cat! This is no
+0050   20 61 74 74 61 63 6b 2c 20 69 74 27 73 20 6d 79    attack, it's my
+0060   20 68 75 6d 73 74 65 72 20 50 69 6e 6b 69 65 20    humster Pinkie 
+0070   79 6f 75 20 73 68 6f 75 6c 64 20 74 72 61 63 6b   you should track

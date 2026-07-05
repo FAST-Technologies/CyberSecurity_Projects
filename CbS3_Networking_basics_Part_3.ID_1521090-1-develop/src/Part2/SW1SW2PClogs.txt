@@ -1,0 +1,131 @@
+SW1#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+SW1(config)#
+*Mar  1 00:00:40.983: %LINEPROTO-5-UPDOWN: Line protocol on Interface Vlan1, changed state to up
+SW1(config)#interface range FastEthernet1/14 - 15
+SW1(config-if-range)#channel-group 1 mode active
+                                          ^
+% Invalid input detected at '^' marker.
+
+SW1(config-if-range)#channel-group 1 mode on
+Creating a port-channel interface Port-channel1 
+SW1(config-if-range)#
+*Mar  1 00:01:46.579: %EC-5-BUNDLE: Interface Fa1/15 joined port-channel Po1
+*Mar  1 00:01:47.551: %LINEPROTO-5-UPDOWN: Line protocol on Interface Vlan1, changed state to down
+SW1(config-if-range)#Q
+SW1#Q 
+*Mar  1 00:01:49.327: %LINEPROTO-5-UPDOWN: Line protocol on Interface Port-channel1, changed state to up
+*Mar  1 00:01:50.319: %SYS-5-CONFIG_I: Configured from console by console
+SW1#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+SW1(config)#interface range FastEthernet1/14 - 15
+SW1(config-if-range)#channel-group 1 mode on              
+SW1(config-if-range)#exit
+SW1(config)#interface Port-channel1
+SW1(config-if)#swi
+*Mar  1 00:02:17.931: %LINEPROTO-5-UPDOWN: Line protocol on Interface Vlan1, changed state to up
+SW1(config-if)#switchport mode trunk
+SW1(config-if)#switchport trunk encapsulation dot1q
+SW1(config-if)#switchport trunk allowed vlan 1,10,20,1002-1005
+SW1(config-if)#no shutdown
+SW1(config-if)#exit
+SW1(config)#end
+SW1#wr
+*Mar  1 00:02:56.635: %SYS-5-CONFIG_I: Configured from console by console
+SW1#write memory
+Building configuration...
+[OK]
+SW1#show etherchannel summary
+Flags:  D - down        P - in port-channel
+        I - stand-alone s - suspended
+        R - Layer3      S - Layer2
+        U - in use
+Group Port-channel  Ports
+-----+------------+-----------------------------------------------------------
+1     Po1(SU)     Fa1/14(D)  Fa1/15(P)  
+
+SW1#
+
+SW2#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+SW2(config)#interface range FastEthernet1/14 - 15
+SW2(config-if-range)#channel-group 1 mode on
+Creating a port-channel interface Port-channel1 
+SW2(config-if-range)#e
+*Mar  1 00:02:04.899: %EC-5-BUNDLE: Interface Fa1/15 joined port-channel Po1
+*Mar  1 00:02:05.887: %LINEPROTO-5-UPDOWN: Line protocol on Interface Vlan1, changed state to down
+SW2(config-if-range)#exit
+SW2(config)#
+*Mar  1 00:02:07.863: %LINEPROTO-5-UPDOWN: Line protocol on Interface Port-channel1, changed state to up
+SW2(config)#interface Port-channel1
+SW2(config-if)#switchport mode trunk
+SW2(config-if)#switchport trunk encapsulation dot1q
+SW2(config-if)#
+*Mar  1 00:02:35.939: %LINEPROTO-5-UPDOWN: Line protocol on Interface Vlan1, changed state to up
+SW2(config-if)#switchport trunk allowed vlan 1,10,20,1002-1005
+SW2(config-if)#no shutdown
+SW2(config-if)#exit
+SW2(config)#end
+SW2#write
+*Mar  1 00:02:49.795: %SYS-5-CONFIG_I: Configured from console by console
+SW2#write memory
+Building configuration...
+[OK]
+SW2#show etherchannel summary
+Flags:  D - down        P - in port-channel
+        I - stand-alone s - suspended
+        R - Layer3      S - Layer2
+        U - in use
+Group Port-channel  Ports
+-----+------------+-----------------------------------------------------------
+1     Po1(SU)     Fa1/14(D)  Fa1/15(P)  
+
+SW2#
+
+PC1>
+VPCS> ping 192.168.10.3
+
+host (192.168.10.3) not reachable
+
+VPCS> ip 192.168.10.2 255.255.255.0
+Checking for duplicate address...
+VPCS : 192.168.10.2 255.255.255.0
+
+VPCS> ping 192.168.10.3            
+
+84 bytes from 192.168.10.3 icmp_seq=1 ttl=64 time=1.998 ms
+84 bytes from 192.168.10.3 icmp_seq=2 ttl=64 time=2.301 ms
+84 bytes from 192.168.10.3 icmp_seq=3 ttl=64 time=2.431 ms
+84 bytes from 192.168.10.3 icmp_seq=4 ttl=64 time=2.135 ms
+84 bytes from 192.168.10.3 icmp_seq=5 ttl=64 time=3.198 ms
+
+VPCS> 
+
+PC2>
+VPCS> ip 192.168.20.2 255.255.255.0
+Checking for duplicate address...
+VPCS : 192.168.20.2 255.255.255.0
+
+VPCS> ping 192.168.20.3
+
+84 bytes from 192.168.20.3 icmp_seq=1 ttl=64 time=1.975 ms
+84 bytes from 192.168.20.3 icmp_seq=2 ttl=64 time=2.583 ms
+84 bytes from 192.168.20.3 icmp_seq=3 ttl=64 time=3.272 ms
+84 bytes from 192.168.20.3 icmp_seq=4 ttl=64 time=3.103 ms
+84 bytes from 192.168.20.3 icmp_seq=5 ttl=64 time=2.692 ms
+
+VPCS> 
+
+PC3>
+VPCS> ip 192.168.10.3 255.255.255.0
+Checking for duplicate address...
+VPCS : 192.168.10.3 255.255.255.0
+
+VPCS> 
+
+PC4>
+VPCS> ip 192.168.20.3 255.255.255.0
+Checking for duplicate address...
+VPCS : 192.168.20.3 255.255.255.0
+
+VPCS> 

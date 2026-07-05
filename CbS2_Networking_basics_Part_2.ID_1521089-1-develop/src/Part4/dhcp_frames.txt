@@ -1,0 +1,519 @@
+Выполняем команду bootp
+
+Discover: От PC1 (0.0.0.0 → 255.255.255.255).
+Offer: От R3.
+Request: От PC1.
+Ack: От R3 (IP: 10.10.30.10).
+
+Фреймы:
+
+5	16.417212	0.0.0.0	255.255.255.255	DHCP	406	DHCP Discover - Transaction ID 0xe8096564
+
+Frame 5: 406 bytes on wire (3248 bits), 406 bytes captured (3248 bits) on interface -, id 0
+    Section number: 1
+    Interface id: 0 (-)
+        Interface name: -
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 13, 2025 17:24:53.639432000 +07
+    UTC Arrival Time: Jul 13, 2025 10:24:53.639432000 UTC
+    Epoch Arrival Time: 1752402293.639432000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.838989000 seconds]
+    [Time delta from previous displayed frame: 0.000000000 seconds]
+    [Time since reference or first frame: 16.417212000 seconds]
+    Frame Number: 5
+    Frame Length: 406 bytes (3248 bits)
+    Capture Length: 406 bytes (3248 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:dhcp]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: 00:50:79:66:68:00 (00:50:79:66:68:00), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+    Destination: Broadcast (ff:ff:ff:ff:ff:ff)
+        Address: Broadcast (ff:ff:ff:ff:ff:ff)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...1 .... .... .... .... = IG bit: Group address (multicast/broadcast)
+    Source: 00:50:79:66:68:00 (00:50:79:66:68:00)
+        Address: 00:50:79:66:68:00 (00:50:79:66:68:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 0.0.0.0, Dst: 255.255.255.255
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x10 (DSCP: Unknown, ECN: Not-ECT)
+        0001 00.. = Differentiated Services Codepoint: Unknown (4)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 392
+    Identification: 0x0000 (0)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 16
+    Protocol: UDP (17)
+    Header Checksum: 0xa956 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 0.0.0.0
+    Destination Address: 255.255.255.255
+User Datagram Protocol, Src Port: 68, Dst Port: 67
+    Source Port: 68
+    Destination Port: 67
+    Length: 372
+    Checksum: 0x9cfd [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 0]
+    [Timestamps]
+        [Time since first frame: 0.000000000 seconds]
+        [Time since previous frame: 0.000000000 seconds]
+    UDP payload (364 bytes)
+Dynamic Host Configuration Protocol (Discover)
+    Message type: Boot Request (1)
+    Hardware type: Ethernet (0x01)
+    Hardware address length: 6
+    Hops: 0
+    Transaction ID: 0xe8096564
+    Seconds elapsed: 0
+    Bootp flags: 0x0000 (Unicast)
+        0... .... .... .... = Broadcast flag: Unicast
+        .000 0000 0000 0000 = Reserved flags: 0x0000
+    Client IP address: 0.0.0.0
+    Your (client) IP address: 0.0.0.0
+    Next server IP address: 0.0.0.0
+    Relay agent IP address: 0.0.0.0
+    Client MAC address: 00:50:79:66:68:00 (00:50:79:66:68:00)
+    Client hardware address padding: 00000000000000000000
+    Server host name not given
+    Boot file name not given
+    Magic cookie: DHCP
+    Option: (53) DHCP Message Type (Discover)
+        Length: 1
+        DHCP: Discover (1)
+    Option: (12) Host Name
+        Length: 3
+        Host Name: PC1
+    Option: (61) Client identifier
+        Length: 7
+        Hardware type: Ethernet (0x01)
+        Client MAC address: 00:50:79:66:68:00 (00:50:79:66:68:00)
+    Option: (255) End
+        Option End: 255
+    Padding: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+
+D!
+
+6	16.425612	10.10.30.1	10.10.30.10	DHCP	342	DHCP Offer    - Transaction ID 0xe8096564
+
+Frame 6: 342 bytes on wire (2736 bits), 342 bytes captured (2736 bits) on interface -, id 0
+    Section number: 1
+    Interface id: 0 (-)
+        Interface name: -
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 13, 2025 17:24:53.647832000 +07
+    UTC Arrival Time: Jul 13, 2025 10:24:53.647832000 UTC
+    Epoch Arrival Time: 1752402293.647832000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.008400000 seconds]
+    [Time delta from previous displayed frame: 0.008400000 seconds]
+    [Time since reference or first frame: 16.425612000 seconds]
+    Frame Number: 6
+    Frame Length: 342 bytes (2736 bits)
+    Capture Length: 342 bytes (2736 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:dhcp]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: c4:03:2c:ba:00:01 (c4:03:2c:ba:00:01), Dst: 00:50:79:66:68:00 (00:50:79:66:68:00)
+    Destination: 00:50:79:66:68:00 (00:50:79:66:68:00)
+        Address: 00:50:79:66:68:00 (00:50:79:66:68:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: c4:03:2c:ba:00:01 (c4:03:2c:ba:00:01)
+        Address: c4:03:2c:ba:00:01 (c4:03:2c:ba:00:01)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.10.30.1, Dst: 10.10.30.10
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 328
+    Identification: 0x0003 (3)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 255
+    Protocol: UDP (17)
+    Header Checksum: 0x6a83 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.10.30.1
+    Destination Address: 10.10.30.10
+User Datagram Protocol, Src Port: 67, Dst Port: 68
+    Source Port: 67
+    Destination Port: 68
+    Length: 308
+    Checksum: 0x0579 [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 1]
+    [Timestamps]
+        [Time since first frame: 0.000000000 seconds]
+        [Time since previous frame: 0.000000000 seconds]
+    UDP payload (300 bytes)
+Dynamic Host Configuration Protocol (Offer)
+    Message type: Boot Reply (2)
+    Hardware type: Ethernet (0x01)
+    Hardware address length: 6
+    Hops: 0
+    Transaction ID: 0xe8096564
+    Seconds elapsed: 0
+    Bootp flags: 0x0000 (Unicast)
+        0... .... .... .... = Broadcast flag: Unicast
+        .000 0000 0000 0000 = Reserved flags: 0x0000
+    Client IP address: 0.0.0.0
+    Your (client) IP address: 10.10.30.10
+    Next server IP address: 0.0.0.0
+    Relay agent IP address: 0.0.0.0
+    Client MAC address: 00:50:79:66:68:00 (00:50:79:66:68:00)
+    Client hardware address padding: 00000000000000000000
+    Server host name not given
+    Boot file name not given
+    Magic cookie: DHCP
+    Option: (53) DHCP Message Type (Offer)
+        Length: 1
+        DHCP: Offer (2)
+    Option: (54) DHCP Server Identifier (10.10.30.1)
+        Length: 4
+        DHCP Server Identifier: 10.10.30.1
+    Option: (51) IP Address Lease Time
+        Length: 4
+        IP Address Lease Time: 39 minutes, 49 seconds (2389)
+    Option: (58) Renewal Time Value
+        Length: 4
+        Renewal Time Value: 19 minutes, 54 seconds (1194)
+    Option: (59) Rebinding Time Value
+        Length: 4
+        Rebinding Time Value: 34 minutes, 50 seconds (2090)
+    Option: (1) Subnet Mask (255.255.255.0)
+        Length: 4
+        Subnet Mask: 255.255.255.0
+    Option: (3) Router
+        Length: 4
+        Router: 10.10.30.1
+    Option: (255) End
+        Option End: 255
+    Padding: 0000000000000000000000000000000000000000
+
+O!
+
+7	17.417430	0.0.0.0	255.255.255.255	DHCP	406	DHCP Request  - Transaction ID 0xe8096564
+
+Frame 7: 406 bytes on wire (3248 bits), 406 bytes captured (3248 bits) on interface -, id 0
+    Section number: 1
+    Interface id: 0 (-)
+        Interface name: -
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 13, 2025 17:24:54.639650000 +07
+    UTC Arrival Time: Jul 13, 2025 10:24:54.639650000 UTC
+    Epoch Arrival Time: 1752402294.639650000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.991818000 seconds]
+    [Time delta from previous displayed frame: 0.991818000 seconds]
+    [Time since reference or first frame: 17.417430000 seconds]
+    Frame Number: 7
+    Frame Length: 406 bytes (3248 bits)
+    Capture Length: 406 bytes (3248 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:dhcp]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: 00:50:79:66:68:00 (00:50:79:66:68:00), Dst: c4:03:2c:ba:00:01 (c4:03:2c:ba:00:01)
+    Destination: c4:03:2c:ba:00:01 (c4:03:2c:ba:00:01)
+        Address: c4:03:2c:ba:00:01 (c4:03:2c:ba:00:01)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: 00:50:79:66:68:00 (00:50:79:66:68:00)
+        Address: 00:50:79:66:68:00 (00:50:79:66:68:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 0.0.0.0, Dst: 255.255.255.255
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x10 (DSCP: Unknown, ECN: Not-ECT)
+        0001 00.. = Differentiated Services Codepoint: Unknown (4)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 392
+    Identification: 0x0000 (0)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 16
+    Protocol: UDP (17)
+    Header Checksum: 0xa956 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 0.0.0.0
+    Destination Address: 255.255.255.255
+User Datagram Protocol, Src Port: 68, Dst Port: 67
+    Source Port: 68
+    Destination Port: 67
+    Length: 372
+    Checksum: 0xfa2d [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 0]
+    [Timestamps]
+        [Time since first frame: 1.000218000 seconds]
+        [Time since previous frame: 1.000218000 seconds]
+    UDP payload (364 bytes)
+Dynamic Host Configuration Protocol (Request)
+    Message type: Boot Request (1)
+    Hardware type: Ethernet (0x01)
+    Hardware address length: 6
+    Hops: 0
+    Transaction ID: 0xe8096564
+    Seconds elapsed: 0
+    Bootp flags: 0x0000 (Unicast)
+        0... .... .... .... = Broadcast flag: Unicast
+        .000 0000 0000 0000 = Reserved flags: 0x0000
+    Client IP address: 10.10.30.10
+    Your (client) IP address: 0.0.0.0
+    Next server IP address: 0.0.0.0
+    Relay agent IP address: 0.0.0.0
+    Client MAC address: 00:50:79:66:68:00 (00:50:79:66:68:00)
+    Client hardware address padding: 00000000000000000000
+    Server host name not given
+    Boot file name not given
+    Magic cookie: DHCP
+    Option: (53) DHCP Message Type (Request)
+        Length: 1
+        DHCP: Request (3)
+    Option: (54) DHCP Server Identifier (10.10.30.1)
+        Length: 4
+        DHCP Server Identifier: 10.10.30.1
+    Option: (50) Requested IP Address (10.10.30.10)
+        Length: 4
+        Requested IP Address: 10.10.30.10
+    Option: (61) Client identifier
+        Length: 7
+        Hardware type: Ethernet (0x01)
+        Client MAC address: 00:50:79:66:68:00 (00:50:79:66:68:00)
+    Option: (12) Host Name
+        Length: 3
+        Host Name: PC1
+    Option: (55) Parameter Request List
+        Length: 4
+        Parameter Request List Item: (1) Subnet Mask
+        Parameter Request List Item: (3) Router
+        Parameter Request List Item: (6) Domain Name Server
+        Parameter Request List Item: (15) Domain Name
+    Option: (255) End
+        Option End: 255
+    Padding: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+
+R!!
+
+8	17.426613	10.10.30.1	10.10.30.10	DHCP	342	DHCP ACK      - Transaction ID 0xe8096564
+
+Frame 8: 342 bytes on wire (2736 bits), 342 bytes captured (2736 bits) on interface -, id 0
+    Section number: 1
+    Interface id: 0 (-)
+        Interface name: -
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 13, 2025 17:24:54.648833000 +07
+    UTC Arrival Time: Jul 13, 2025 10:24:54.648833000 UTC
+    Epoch Arrival Time: 1752402294.648833000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.009183000 seconds]
+    [Time delta from previous displayed frame: 0.009183000 seconds]
+    [Time since reference or first frame: 17.426613000 seconds]
+    Frame Number: 8
+    Frame Length: 342 bytes (2736 bits)
+    Capture Length: 342 bytes (2736 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:dhcp]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: c4:03:2c:ba:00:01 (c4:03:2c:ba:00:01), Dst: 00:50:79:66:68:00 (00:50:79:66:68:00)
+    Destination: 00:50:79:66:68:00 (00:50:79:66:68:00)
+        Address: 00:50:79:66:68:00 (00:50:79:66:68:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: c4:03:2c:ba:00:01 (c4:03:2c:ba:00:01)
+        Address: c4:03:2c:ba:00:01 (c4:03:2c:ba:00:01)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.10.30.1, Dst: 10.10.30.10
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 328
+    Identification: 0x0004 (4)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 255
+    Protocol: UDP (17)
+    Header Checksum: 0x6a82 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.10.30.1
+    Destination Address: 10.10.30.10
+User Datagram Protocol, Src Port: 67, Dst Port: 68
+    Source Port: 67
+    Destination Port: 68
+    Length: 308
+    Checksum: 0x2e5f [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 1]
+    [Timestamps]
+        [Time since first frame: 1.001001000 seconds]
+        [Time since previous frame: 1.001001000 seconds]
+    UDP payload (300 bytes)
+Dynamic Host Configuration Protocol (ACK)
+    Message type: Boot Reply (2)
+    Hardware type: Ethernet (0x01)
+    Hardware address length: 6
+    Hops: 0
+    Transaction ID: 0xe8096564
+    Seconds elapsed: 0
+    Bootp flags: 0x0000 (Unicast)
+        0... .... .... .... = Broadcast flag: Unicast
+        .000 0000 0000 0000 = Reserved flags: 0x0000
+    Client IP address: 10.10.30.10
+    Your (client) IP address: 10.10.30.10
+    Next server IP address: 0.0.0.0
+    Relay agent IP address: 0.0.0.0
+    Client MAC address: 00:50:79:66:68:00 (00:50:79:66:68:00)
+    Client hardware address padding: 00000000000000000000
+    Server host name not given
+    Boot file name not given
+    Magic cookie: DHCP
+    Option: (53) DHCP Message Type (ACK)
+        Length: 1
+        DHCP: ACK (5)
+    Option: (54) DHCP Server Identifier (10.10.30.1)
+        Length: 4
+        DHCP Server Identifier: 10.10.30.1
+    Option: (51) IP Address Lease Time
+        Length: 4
+        IP Address Lease Time: 50 minutes (3000)
+    Option: (58) Renewal Time Value
+        Length: 4
+        Renewal Time Value: 25 minutes (1500)
+    Option: (59) Rebinding Time Value
+        Length: 4
+        Rebinding Time Value: 43 minutes, 45 seconds (2625)
+    Option: (1) Subnet Mask (255.255.255.0)
+        Length: 4
+        Subnet Mask: 255.255.255.0
+    Option: (3) Router
+        Length: 4
+        Router: 10.10.30.1
+    Option: (255) End
+        Option End: 255
+    Padding: 0000000000000000000000000000000000000000
+
+DORA!
+
+Полный ответ для проверки смотри в файле dhcp.txt
+
+Настройка DHCP:
+
+Добавляем компьютер VPCS в проект
+
+Настройка R3:
+
+R3#configure terminal
+R3(config)#interface FastEthernet0/1
+R3(config-if)#ip address 10.10.30.1 255.255.255.0
+R3(config-if)#no shutdown
+R3(config-if)#exit
+
+Настройка сервиса DHCP:
+
+R3(config)#ip dhcp excluded-address 10.10.30.1 10.10.30.9  # Исключаем адреса для роутера и резерва
+R3(config)#ip dhcp pool VLAN30
+R3(dhcp-config)#network 10.10.30.0 255.255.255.0
+R3(dhcp-config)#default-router 10.10.30.1
+R3(dhcp-config)#lease 0 0 50  # Лизинг на 50 минут
+R3(dhcp-config)#exit
+R3(config)#exit
+R3#write memory
+
+R3#show ip interface brief - для проверки активности интерфейса
+
+Interface                  IP-Address      OK? Method Status                Protocol
+FastEthernet0/0            10.10.20.2      YES NVRAM  up                    up      
+FastEthernet0/1            10.10.30.1      YES manual up                    up
+
+R3#show ip dhcp binding - проверяем пул после настройки vPC
+
+Bindings from all pools not associated with VRF:
+IP address          Client-ID/	 	    Lease expiration        Type
+		    Hardware address/
+		    User name
+10.10.30.10         0100.5079.6668.00       Mar 01 2002 07:54 AM    Automatic
+
+R3#show running-config | include dhcp - команда проверка конфигурации
+
+no ip dhcp use vrf connected
+ip dhcp excluded-address 10.10.30.1 10.10.30.9
+ip dhcp pool VLAN30
+
+R3#show ip dhcp pool - основная команда проверки пула
+
+Pool VLAN30 :
+ Utilization mark (high/low)    : 100 / 0
+ Subnet size (first/next)       : 0 / 0 
+ Total addresses                : 254
+ Leased addresses               : 1
+ Pending event                  : none
+ 1 subnet is currently in the pool :
+ Current index        IP address range                    Leased addresses
+ 10.10.30.11          10.10.30.1       - 10.10.30.254      1
+
+После включения WiresharK:
+
+Проверим удачность настройки vPC:
+
+PC1: PC1> ip dhcp
+DDORA IP 10.10.30.10/24 GW 10.10.30.1
+
+PC1: PC1> show ip
+
+NAME        : PC1[1]
+IP/MASK     : 10.10.30.10/24
+GATEWAY     : 10.10.30.1
+DNS         : 
+DHCP SERVER : 10.10.30.1
+DHCP LEASE  : 2726, 3000/1500/2625
+MAC         : 00:50:79:66:68:00
+LPORT       : 10016
+RHOST:PORT  : 127.0.0.1:10017
+MTU         : 1500
+
+Отслеживаем соединение между PC1 и R3:
+
+PC1> ping 10.10.30.1
+
+PC1> arp - проверяем наличие целевого MAC-адреса
+
+c4:03:2c:ba:00:01  10.10.30.1 expires in 65 seconds
+
+Проверяем успешность, находим c помощью фильтра bootp пакеты DHCP в Wireshark - находится DORA
+
+

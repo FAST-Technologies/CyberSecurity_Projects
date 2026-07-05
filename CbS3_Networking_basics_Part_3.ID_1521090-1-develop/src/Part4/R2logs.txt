@@ -1,0 +1,49 @@
+R2#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+R2(config)#interface FastEthernet0/0
+R2(config-if)#ip address 192.168.1.2 255.255.255.0
+R2(config-if)#standby 1 ip 192.168.1.10
+R2(config-if)#standby 1 priority 100
+R2(config-if)#standby 1 preempt
+R2(config-if)#no shutdown
+R2(config-if)#exit
+R2(config)#end
+R2#wri
+*Mar  1 00:02:29.551: %LINK-3-UPDOWN: Interface FastEthernet0/0, changed state to up
+*Mar  1 00:02:30.647: %SYS-5-CONFIG_I: Configured from console by console
+*Mar  1 00:02:30.651: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/0, changed state to up
+R2#write memory
+Building configuration...
+[OK]
+R2#
+*Mar  1 00:02:48.563: %HSRP-5-STATECHANGE: FastEthernet0/0 Grp 1 state Speak -> Standby
+R2#show standby
+FastEthernet0/0 - Group 1
+  State is Standby
+    1 state change, last state change 00:01:05
+  Virtual IP address is 192.168.1.10
+  Active virtual MAC address is 0000.0c07.ac01
+    Local virtual MAC address is 0000.0c07.ac01 (v1 default)
+  Hello time 3 sec, hold time 10 sec
+    Next hello sent in 0.660 secs
+  Preemption enabled
+  Active router is 192.168.1.1, priority 110 (expires in 8.684 sec)
+  Standby router is local
+  Priority 100 (default 100)
+  IP redundancy name is "hsrp-Fa0/0-1" (default)
+R2#show standby
+FastEthernet0/0 - Group 1
+  State is Standby
+    1 state change, last state change 00:03:34
+  Virtual IP address is 192.168.1.10
+  Active virtual MAC address is 0000.0c07.ac01
+    Local virtual MAC address is 0000.0c07.ac01 (v1 default)
+  Hello time 3 sec, hold time 10 sec
+    Next hello sent in 1.252 secs
+  Preemption enabled
+  Active router is 192.168.1.1, priority 110 (expires in 8.044 sec)
+  Standby router is local
+  Priority 100 (default 100)
+  IP redundancy name is "hsrp-Fa0/0-1" (default)
+R2#
+

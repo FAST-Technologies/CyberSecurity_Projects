@@ -1,0 +1,180 @@
+5	15.572690	c4:03:53:74:00:00	Broadcast	ARP	60	Who has 10.10.10.2? Tell 10.10.10.1
+
+Frame 5: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface -, id 0
+    Section number: 1
+    Interface id: 0 (-)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 12, 2025 10:20:20.259028000 +07
+    UTC Arrival Time: Jul 12, 2025 03:20:20.259028000 UTC
+    Epoch Arrival Time: 1752290420.259028000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 1.929673000 seconds]
+    [Time delta from previous displayed frame: 0.000000000 seconds]
+    [Time since reference or first frame: 15.572690000 seconds]
+    Frame Number: 5
+    Frame Length: 60 bytes (480 bits)
+    Capture Length: 60 bytes (480 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:arp]
+    [Coloring Rule Name: ARP]
+    [Coloring Rule String: arp]
+Ethernet II, Src: c4:03:53:74:00:00 (c4:03:53:74:00:00), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+    Destination: Broadcast (ff:ff:ff:ff:ff:ff) - Видим Broadcast адрес
+    Source: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+    Type: ARP (0x0806)
+    Padding: 000000000000000000000000000000000000
+Address Resolution Protocol (request)
+    Hardware type: Ethernet (1)
+    Protocol type: IPv4 (0x0800)
+    Hardware size: 6
+    Protocol size: 4
+    Opcode: request (1)
+    Sender MAC address: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+    Sender IP address: 10.10.10.1
+    Target MAC address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+    Target IP address: 10.10.10.2
+
+6	15.575658	c4:04:53:90:00:00	c4:03:53:74:00:00	ARP	60	10.10.10.2 is at c4:04:53:90:00:00
+
+Frame 6: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface -, id 0
+    Section number: 1
+    Interface id: 0 (-)
+        Interface name: -
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 12, 2025 10:20:20.261996000 +07
+    UTC Arrival Time: Jul 12, 2025 03:20:20.261996000 UTC
+    Epoch Arrival Time: 1752290420.261996000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.002968000 seconds]
+    [Time delta from previous displayed frame: 0.002968000 seconds]
+    [Time since reference or first frame: 15.575658000 seconds]
+    Frame Number: 6
+    Frame Length: 60 bytes (480 bits)
+    Capture Length: 60 bytes (480 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:arp]
+    [Coloring Rule Name: ARP]
+    [Coloring Rule String: arp]
+Ethernet II, Src: c4:04:53:90:00:00 (c4:04:53:90:00:00), Dst: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+    Destination: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+        Address: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: c4:04:53:90:00:00 (c4:04:53:90:00:00)
+        Address: c4:04:53:90:00:00 (c4:04:53:90:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: ARP (0x0806)
+    Padding: 000000000000000000000000000000000000
+Address Resolution Protocol (reply)
+    Hardware type: Ethernet (1)
+    Protocol type: IPv4 (0x0800)
+    Hardware size: 6
+    Protocol size: 4
+    Opcode: reply (2)
+    Sender MAC address: c4:04:53:90:00:00 (c4:04:53:90:00:00)
+    Sender IP address: 10.10.10.2
+    Target MAC address: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+    Target IP address: 10.10.10.1
+
+Это был ответный пакет (ARP reply)
+
+Так как сохранялся остановленный проект, повторим настройку конфигурации для роутеров 1 и 2
+
+Роутер 1 (Routerd1):
+
+Routerd1# show running-config
+Routerd1# configure terminal
+Routerd1(config)# ip multicast-routing
+Routerd1(config)# interface FastEthernet0/0
+Routerd1(config-if)# ip address 10.10.10.1 255.255.255.0
+Routerd1(config-if)# no shutdown
+Routerd1(config-if)# ip pim sparse-mode
+Routerd1(config-if)# ip igmp join-group 224.0.0.1
+Routerd1(config-if)# exit
+Routerd1(config)# exit
+Routerd1# show ip pim neighbor
+
+Роутер 2 (Routerd2):
+
+Routerd2# show running-config
+Routerd2# configure terminal
+Routerd2(config)# ip multicast-routing
+Routerd2(config)# interface FastEthernet0/0
+Routerd2(config-if)# ip address 10.10.10.2 255.255.255.0
+Routerd2(config-if)# no shutdown
+Routerd2(config-if)# ip pim sparse-mode
+Routerd2(config-if)# exit
+Routerd2(config)# exit
+Routerd2# show ip pim neighbor
+
+Пример выполнения ARP:
+
+Routerd1# ping 10.10.10.2
+Routerd1# show arp
+
+Если APR кэш сохранен:
+
+Routerd1# clear arp-cache
+
+или
+
+Routerd1# clear arp
+
+или
+
+Right-click > Reload в GNS3 при нажатии на Роутер + повторная перенастройка роутера
+
+В моем случае работало автосохранение, сохранять конфигурацию роутеров не пришлось, однако могут понадобиться
+следующие команды настройки конфигурации:
+
+Routerd1# write
+
+или
+
+Routerd1# copy running-config startup-config
+
+или
+
+Routerd1# write memory
+
+Для сохранения конфигурации роутеров!
+
+
+В случае, если Wireshark не установлен и не настроен, нужно сделать следующее:
+
+Проверка работы сервиса:
+
+wireshark &
+
+Установка в случае необходимости:
+
+sudo apt update
+sudo apt install wireshark -y
+
+Настройка Wireshark в GNS3
+
+Открытие настроек:
+
+В GNS3: Edit > Preferences.
+
+Настройка пути к Wireshark:
+
+Перейдите в раздел Packet Capture > Packet capture preferences.
+
+В поле Packet capture analyzer command укажите путь к Wireshark:
+Если Wireshark установлен в WSL: /usr/bin/wireshark %c.
+
+Если используете Windows (через WSL-браузер): C:\Program Files\Wireshark\Wireshark.exe %c (нужен правильный путь к исполняемому файлу).
+
+Установите галочку Automatically start packet capture application.
+
+Сохранение:
+Нажмите Apply и OK
+
+После перезагрузки можно успешно устанавливать соединение у машин и выполнять захват траффика
+
+
+Для проверки проекта в этом задании нужен файл gns3_1.gns3project

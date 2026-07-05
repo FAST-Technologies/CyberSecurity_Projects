@@ -1,0 +1,174 @@
+- Какие тип и класс запроса видны в DNS-запросе?
+  Тип запроса: A (хост-адрес).
+  Класс запроса: IN (Internet) (0x0001).
+
+Подсказка: фреймы-результаты сетевого траффика Wireshark:
+
+6	15.301385	10.10.10.2	10.10.10.1	DNS	67	Standard query 0xf4b6 A my.site  Frame 6: 67 bytes on wire (536 bits), 67 bytes captured (536 bits) on interface -, id 0
+    Section number: 1
+    Interface id: 0 (-)
+        Interface name: -
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 13, 2025 20:16:52.284486000 +07
+    UTC Arrival Time: Jul 13, 2025 13:16:52.284486000 UTC
+    Epoch Arrival Time: 1752412612.284486000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.873717000 seconds]
+    [Time delta from previous displayed frame: 0.873717000 seconds]
+    [Time since reference or first frame: 15.301385000 seconds]
+    Frame Number: 6
+    Frame Length: 67 bytes (536 bits)
+    Capture Length: 67 bytes (536 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:dns]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: c4:02:2c:9c:00:00 (c4:02:2c:9c:00:00), Dst: c4:01:2c:7d:00:00 (c4:01:2c:7d:00:00)
+    Destination: c4:01:2c:7d:00:00 (c4:01:2c:7d:00:00)
+        Address: c4:01:2c:7d:00:00 (c4:01:2c:7d:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: c4:02:2c:9c:00:00 (c4:02:2c:9c:00:00)
+        Address: c4:02:2c:9c:00:00 (c4:02:2c:9c:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.10.10.2, Dst: 10.10.10.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 53
+    Identification: 0x0000 (0)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 255
+    Protocol: UDP (17)
+    Header Checksum: 0x93a1 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.10.10.2
+    Destination Address: 10.10.10.1
+User Datagram Protocol, Src Port: 64054, Dst Port: 53
+    Source Port: 64054
+    Destination Port: 53
+    Length: 33
+    Checksum: 0x8231 [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 0]
+    [Timestamps]
+        [Time since first frame: 0.000000000 seconds]
+        [Time since previous frame: 0.000000000 seconds]
+    UDP payload (25 bytes)
+Domain Name System (query)
+    Transaction ID: 0xf4b6
+    Flags: 0x0100 Standard query
+        0... .... .... .... = Response: Message is a query
+        .000 0... .... .... = Opcode: Standard query (0)
+        .... ..0. .... .... = Truncated: Message is not truncated
+        .... ...1 .... .... = Recursion desired: Do query recursively
+        .... .... .0.. .... = Z: reserved (0)
+        .... .... ...0 .... = Non-authenticated data: Unacceptable
+    Questions: 1
+    Answer RRs: 0
+    Authority RRs: 0
+    Additional RRs: 0
+    Queries
+        my.site: type A, class IN
+            Name: my.site
+            [Name Length: 7]
+            [Label Count: 2]
+            Type: A (1) (Host Address)
+            Class: IN (0x0001)
+    [Response In: 7]
+7	15.308249	10.10.10.1	10.10.10.2	DNS	83	Standard query response 0xf4b6 A my.site A 192.168.1.1 Frame 7: 83 bytes on wire (664 bits), 83 bytes captured (664 bits) on interface -, id 0
+    Section number: 1
+    Interface id: 0 (-)
+        Interface name: -
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 13, 2025 20:16:52.291350000 +07
+    UTC Arrival Time: Jul 13, 2025 13:16:52.291350000 UTC
+    Epoch Arrival Time: 1752412612.291350000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.006864000 seconds]
+    [Time delta from previous displayed frame: 0.006864000 seconds]
+    [Time since reference or first frame: 15.308249000 seconds]
+    Frame Number: 7
+    Frame Length: 83 bytes (664 bits)
+    Capture Length: 83 bytes (664 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:dns]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: c4:01:2c:7d:00:00 (c4:01:2c:7d:00:00), Dst: c4:02:2c:9c:00:00 (c4:02:2c:9c:00:00)
+    Destination: c4:02:2c:9c:00:00 (c4:02:2c:9c:00:00)
+        Address: c4:02:2c:9c:00:00 (c4:02:2c:9c:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: c4:01:2c:7d:00:00 (c4:01:2c:7d:00:00)
+        Address: c4:01:2c:7d:00:00 (c4:01:2c:7d:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.10.10.1, Dst: 10.10.10.2
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 69
+    Identification: 0x0002 (2)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 255
+    Protocol: UDP (17)
+    Header Checksum: 0x938f [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.10.10.1
+    Destination Address: 10.10.10.2
+User Datagram Protocol, Src Port: 53, Dst Port: 64054
+    Source Port: 53
+    Destination Port: 64054
+    Length: 49
+    Checksum: 0x3b0e [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 0]
+    [Timestamps]
+        [Time since first frame: 0.006864000 seconds]
+        [Time since previous frame: 0.006864000 seconds]
+    UDP payload (41 bytes)
+Domain Name System (response)
+    Transaction ID: 0xf4b6
+    Flags: 0x8180 Standard query response, No error
+        1... .... .... .... = Response: Message is a response
+        .000 0... .... .... = Opcode: Standard query (0)
+        .... .0.. .... .... = Authoritative: Server is not an authority for domain
+        .... ..0. .... .... = Truncated: Message is not truncated
+        .... ...1 .... .... = Recursion desired: Do query recursively
+        .... .... 1... .... = Recursion available: Server can do recursive queries
+        .... .... .0.. .... = Z: reserved (0)
+        .... .... ..0. .... = Answer authenticated: Answer/authority portion was not authenticated by the server
+        .... .... ...0 .... = Non-authenticated data: Unacceptable
+        .... .... .... 0000 = Reply code: No error (0)
+    Questions: 1
+    Answer RRs: 1
+    Authority RRs: 0
+    Additional RRs: 0
+    Queries
+        my.site: type A, class IN
+            Name: my.site
+            [Name Length: 7]
+            [Label Count: 2]
+            Type: A (1) (Host Address)
+            Class: IN (0x0001)
+    Answers
+    [Request In: 6]
+    [Time: 0.006864000 seconds]

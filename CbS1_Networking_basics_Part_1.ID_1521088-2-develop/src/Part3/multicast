@@ -1,0 +1,262 @@
+На какой destination MAC-адрес отправляется ICMP-запрос?
+Ответ: 01:00:5E:00:00:01
+
+Анализ ответа:
+
+4	0.031647	10.10.10.1	224.0.0.1	IGMPv2	60	Membership Query, general
+Frame 4: 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 12, 2025 00:13:45.552458000 +07
+    UTC Arrival Time: Jul 11, 2025 17:13:45.552458000 UTC
+    Epoch Arrival Time: 1752254025.552458000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.010505000 seconds]
+    [Time delta from previous displayed frame: 0.010505000 seconds]
+    [Time since reference or first frame: 0.031647000 seconds]
+    Frame Number: 4
+    Frame Length: 60 bytes (480 bits)
+    Capture Length: 60 bytes (480 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:igmp:igmp]
+    [Coloring Rule Name: Routing]
+    [Coloring Rule String: hsrp || eigrp || ospf || bgp || cdp || vrrp || carp || gvrp || igmp || ismp]
+Ethernet II, Src: c4:03:53:74:00:00 (c4:03:53:74:00:00), Dst: IPv4mcast_01 (01:00:5e:00:00:01)
+    Destination: IPv4mcast_01 (01:00:5e:00:00:01)
+        Address: IPv4mcast_01 (01:00:5e:00:00:01)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...1 .... .... .... .... = IG bit: Group address (multicast/broadcast)
+    Source: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+        Address: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    Padding: 000000000000000000000000000000000000
+Internet Protocol Version 4, Src: 10.10.10.1, Dst: 224.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+        1100 00.. = Differentiated Services Codepoint: Class Selector 6 (48)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 28
+    Identification: 0x0002 (2)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 1
+    Protocol: IGMP (2)
+    Header Checksum: 0xc512 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.10.10.1
+    Destination Address: 224.0.0.1
+Internet Group Management Protocol
+
+65	205.340468	10.10.10.2	224.0.0.13	PIMv2	68	Hello
+Frame 65: 68 bytes on wire (544 bits), 68 bytes captured (544 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 12, 2025 00:17:10.861279000 +07
+    UTC Arrival Time: Jul 11, 2025 17:17:10.861279000 UTC
+    Epoch Arrival Time: 1752254230.861279000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.994313000 seconds]
+    [Time delta from previous displayed frame: 0.994313000 seconds]
+    [Time since reference or first frame: 205.340468000 seconds]
+    Frame Number: 65
+    Frame Length: 68 bytes (544 bits)
+    Capture Length: 68 bytes (544 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:pim]
+    [Coloring Rule Name: Broadcast]
+    [Coloring Rule String: eth[0] & 1]
+Ethernet II, Src: c4:04:53:90:00:00 (c4:04:53:90:00:00), Dst: IPv4mcast_0d (01:00:5e:00:00:0d)
+    Destination: IPv4mcast_0d (01:00:5e:00:00:0d)
+        Address: IPv4mcast_0d (01:00:5e:00:00:0d)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...1 .... .... .... .... = IG bit: Group address (multicast/broadcast)
+    Source: c4:04:53:90:00:00 (c4:04:53:90:00:00)
+        Address: c4:04:53:90:00:00 (c4:04:53:90:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.10.10.2, Dst: 224.0.0.13
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+        1100 00.. = Differentiated Services Codepoint: Class Selector 6 (48)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 54
+    Identification: 0x0005 (5)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 1
+    Protocol: PIM (103)
+    Header Checksum: 0xc483 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.10.10.2
+    Destination Address: 224.0.0.13
+Protocol Independent Multicast
+
+66	206.315116	10.10.10.2	10.10.10.1	ICMP	114	Echo (ping) request  id=0x0000, seq=1/256, ttl=255 (reply in 67)
+Frame 66: 114 bytes on wire (912 bits), 114 bytes captured (912 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 12, 2025 00:17:11.835927000 +07
+    UTC Arrival Time: Jul 11, 2025 17:17:11.835927000 UTC
+    Epoch Arrival Time: 1752254231.835927000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.974648000 seconds]
+    [Time delta from previous displayed frame: 0.974648000 seconds]
+    [Time since reference or first frame: 206.315116000 seconds]
+    Frame Number: 66
+    Frame Length: 114 bytes (912 bits)
+    Capture Length: 114 bytes (912 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:icmp:data]
+    [Coloring Rule Name: ICMP]
+    [Coloring Rule String: icmp || icmpv6]
+Ethernet II, Src: c4:04:53:90:00:00 (c4:04:53:90:00:00), Dst: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+    Destination: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+        Address: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: c4:04:53:90:00:00 (c4:04:53:90:00:00)
+        Address: c4:04:53:90:00:00 (c4:04:53:90:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.10.10.2, Dst: 10.10.10.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 100
+    Identification: 0x0001 (1)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 255
+    Protocol: ICMP (1)
+    Header Checksum: 0x9381 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.10.10.2
+    Destination Address: 10.10.10.1
+Internet Control Message Protocol
+    Type: 8 (Echo (ping) request)
+    Code: 0
+    Checksum: 0x99da [correct]
+    [Checksum Status: Good]
+    Identifier (BE): 0 (0x0000)
+    Identifier (LE): 0 (0x0000)
+    Sequence Number (BE): 1 (0x0001)
+    Sequence Number (LE): 256 (0x0100)
+    [Response frame: 67]
+    Data (72 bytes)
+        Data: 000000000006e468abcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcd
+        [Length: 72]
+
+Анализ:
+Развёртывание полей
+L2 (Ethernet): Destination MAC Address
+Данные: Destination: IPv4mcast_01 (01:00:5e:00:00:01).
+Значение 01:00:5e:00:00:01 точно соответствует ожидаемому multicast-MAC для 224.0.0.1.
+Расчёт:
+IP 224.0.0.1 в бинарном виде: 11100000.00000000.00000000.00000001.
+Первые 4 бита (1110) указывают на multicast.
+Младшие 23 бита: 00000000.00000000.00000001 (1 в десятичном).
+MAC-адрес формируется как 01:00:5E: + (младшие 23 бита в HEX), что даёт 01:00:5E:00:00:01.
+Вывод: Destination MAC-адрес корректен и соответствует multicast-группе 224.0.0.1.
+L3 (IP): Destination IP
+Данные: Destination Address: 224.0.0.1.
+Анализ:
+Значение 224.0.0.1 полностью соответствует multicast-адресу, на который отправлялся запрос.
+Вывод: L3-адрес верен и соответствует заданию.
+ICMP: Тип — Echo (8)
+Данные: Протокол — IGMP (2), а не ICMP.
+Анализ:
+Ожидался тип 8 (Echo Request) для ICMP, но пакет использует IGMP, что типично для multicast-управления (например, Membership Query или Report).
+Это может быть связано с тем, что ping 224.0.0.1 в эмуляции GNS3 сгенерировал IGMP-сообщение вместо ICMP-запроса, что является особенностью Dynamips или настройки IOS.
+Поскольку задание ориентировано на multicast-трафик, и пакет подтверждает отправку на 224.0.0.1 с правильным MAC, мы можем принять этот пакет как подходящий для анализа, учитывая контекст эмуляции.
+Вопрос: На какой destination MAC-адрес отправляется ICMP-запрос?
+Анализ:
+Хотя протокол оказался IGMP, а не ICMP, пакет соответствует multicast-трафику, отправленному на 224.0.0.1. Destination MAC-адрес 01:00:5E:00:00:01 вычислен правильно на основе IP-адреса.
+Поскольку задание требует указать MAC-адрес для multicast-запроса, и этот пакет отражает отправку на multicast-группу, используем полученное значение.
+Ответ:
+Destination MAC-адрес: 01:00:5E:00:00:01.
+Отсутствие ICMP:
+Если в трассе нет пакетов с ICMP Echo Request на 224.0.0.1, это может быть ограничением эмуляции. В реальной сети ping на multicast-адрес обычно не генерирует ответов, а здесь Router2 ответил (см. предыдущие логи), что указывает на аномалию эмуляции.
+IGMP вместо ICMP:
+Пакет Frame 4 — это, вероятно, IGMP Query или Report, отправленный для поддержки PIM. Это допустимо для анализа multicast-механизма.
+
+Повторный результат: (multicast_second.pcap)
+
+8	10.873995	10.10.10.1	224.0.0.1	ICMP	114	Echo (ping) request  id=0x0001, seq=0/0, ttl=255 (multicast)
+Frame 8: 114 bytes on wire (912 bits), 114 bytes captured (912 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul 12, 2025 01:17:32.671925000 +07
+    UTC Arrival Time: Jul 11, 2025 18:17:32.671925000 UTC
+    Epoch Arrival Time: 1752257852.671925000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 1.445741000 seconds]
+    [Time delta from previous displayed frame: 1.445741000 seconds]
+    [Time since reference or first frame: 10.873995000 seconds]
+    Frame Number: 8
+    Frame Length: 114 bytes (912 bits)
+    Capture Length: 114 bytes (912 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:icmp:data]
+    [Coloring Rule Name: ICMP]
+    [Coloring Rule String: icmp || icmpv6]
+Ethernet II, Src: c4:03:53:74:00:00 (c4:03:53:74:00:00), Dst: IPv4mcast_01 (01:00:5e:00:00:01)
+    Destination: IPv4mcast_01 (01:00:5e:00:00:01)
+        Address: IPv4mcast_01 (01:00:5e:00:00:01)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...1 .... .... .... .... = IG bit: Group address (multicast/broadcast)
+    Source: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+        Address: c4:03:53:74:00:00 (c4:03:53:74:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.10.10.1, Dst: 224.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 100
+    Identification: 0x0001 (1)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 255
+        [Expert Info (Note/Sequence): "Time To Live" != 1 for a packet sent to the Local Network Control Block (see RFC 3171)]
+    Protocol: ICMP (1)
+    Header Checksum: 0xc78b [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.10.10.1
+    Destination Address: 224.0.0.1
+Internet Control Message Protocol
+    Type: 8 (Echo (ping) request)
+    Code: 0
+    Checksum: 0xc965 [correct]
+    [Checksum Status: Good]
+    Identifier (BE): 1 (0x0001)
+    Identifier (LE): 256 (0x0100)
+    Sequence Number (BE): 0 (0x0000)
+    Sequence Number (LE): 0 (0x0000)
+    Data (72 bytes)
+        Data: 000000000003b4e0abcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcd
+        [Length: 72]
+Теперь отчетливо видно: Destination: IPv4mcast_01 (01:00:5e:00:00:01), Internet Control Message Protocol
+    Type: 8 (Echo (ping) request)

@@ -1,0 +1,52 @@
+R3#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+R3(config)#interface FastEthernet0/0
+R3(config-if)#ip address 10.0.23.3 255.255.255.0
+R3(config-if)#no shutdown
+R3(config-if)#exit
+R3(config)#
+*Mar  1 00:02:20.847: %LINK-3-UPDOWN: Interface FastEthernet0/0, changed state to up
+*Mar  1 00:02:21.847: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/0, changed state to up
+R3(config)#interface FastEthernet0/1
+R3(config-if)#ip address 192.168.3.1 255.255.255.0
+R3(config-if)#no shutdown
+R3(config-if)#exit
+R3(config)#
+*Mar  1 00:02:47.703: %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to up
+*Mar  1 00:02:48.703: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+R3(config)#router ospf 1
+R3(config-router)#router-id 3.3.3.3
+R3(config-router)#network 10.0.23.0 0.0.0.255 area 0
+R3(config-router)#network 192.168.3.0 0.0.0.255 area 0
+R3(config-router)#ex
+*Mar  1 00:03:22.367: %OSPF-5-ADJCHG: Process 1, Nbr 2.2.2.2 on FastEthernet0/0 from LOADING to FULL, Loading Done
+R3(config-router)#exit
+R3(config)#end
+R3#writ
+*Mar  1 00:03:25.755: %SYS-5-CONFIG_I: Configured from console by console
+R3#write memory
+Building configuration...
+[OK]
+R3#ping 192.168.1.1
+
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 192.168.1.1, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 20/20/20 ms
+R3#show ip route
+Codes: C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route
+
+Gateway of last resort is not set
+
+     10.0.0.0/24 is subnetted, 2 subnets
+O       10.0.12.0 [110/20] via 10.0.23.2, 00:00:42, FastEthernet0/0
+C       10.0.23.0 is directly connected, FastEthernet0/0
+O    192.168.1.0/24 [110/30] via 10.0.23.2, 00:00:42, FastEthernet0/0
+C    192.168.3.0/24 is directly connected, FastEthernet0/1
+R3#
